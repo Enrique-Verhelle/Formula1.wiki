@@ -24,3 +24,9 @@
 * een rijdersklassement bekijken
 
 * een willekeurige racer uit een renstal weergeven (uitbreiding)
+
+## Interne linken
+
+Link naar de dev-sectie: [[DevGuide]]
+
+## Externe linken
