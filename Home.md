@@ -25,8 +25,11 @@
 
 * een willekeurige racer uit een renstal weergeven (uitbreiding)
 
-## Interne linken
+## Interne linken:
 
-Link naar de dev-sectie: [[DevGuide]]
+* Link naar de dev-sectie: [[DevGuide]]
 
-## Externe linken
+## Externe linken:
+
+* [GitHub Guides](https://guides.github.com)
+* [Formula 1 Official](https://www.formula1.com)
